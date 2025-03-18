@@ -33,3 +33,94 @@ Adds helpful features to the statistics screen. Also provides a way to add stati
 
 **Mods:**
 - _Better Statistics Screen_
+***
+### Better bundle UI
+
+Allows you to use a bundle like a chest, using the keybind. (Default keybind: `Shift` + `Right-click`)
+
+**Mods:**
+- _Bundle Inventory_
+***
+### Chat improvements
+
+Prevents spamming by combining chat messages and raises chat history limit.
+
+**Mods:**
+- _Compact Chat
+- _More Chat History_
+***
+### Dual hotbar
+
+Allows hotswapping hotbars using the keybind. (Default keybind: `V`) Swaps with the 3rd inventory row.
+
+**Mods:**
+- _Double Hotbar_
+***
+### In-game browser
+
+Allows you to browse the web using the keybind. (Default keybind: `B`)
+
+**Mods:**
+- _Cubium_
+***
+### Better keybinds screen
+
+Adds search functions to the keybinds menu.
+
+**Mods:**
+- _Controlling_
+
+### Custom crosshair
+
+Allows for customizing the vanilla crosshair and dynamically changing the crosshair in different situations.
+
+**Mods:**
+- _Dynamic Crosshair_
+- _Dynamic Crosshair Compat_
+  - Depends on _Dynamic Crosshair_
+***
+### Custom UIs
+
+Allows for changing vanilla and mod UIs. DO NOT DISABLE THIS!!
+
+**Mods:**
+- _FancyMenu_
+***
+### Auto lapis
+
+Automatically inserts lapis in enchantment tables.
+
+**Mods:**
+- _Lapis My Zuli_
+***
+### Move while in UIs
+
+Allows you to move while in various UIs. (Inventory, pause, etc.)
+
+**Mods:**
+- _InvMove_
+***
+### Inventory improvements
+
+Slot cycling, durability HUD, automatic stack refill, automatic tool selection, inventory sorting, and paperdoll. Also allows items to be visible in boats and dynamic armor bar colors. Press the keybind to quickly switch to other containers, the default is `TAB`.
+
+**Mods:**
+- _Frostbyte's Improved Inventory_
+***
+### Better tooltips
+
+Maps show previews, shulker boxes show their contents in the form of an image.
+
+**Mods:**
+- _Frostbyte's Improved Inventory_
+***
+### Modern UI
+
+Smooth UI transitions, smooth scrolling, non-common items have particle trails when moving them in inventories.
+
+**Mods:**
+- _Smooth Screen_
+- _Immersive UI_
+- _Smooth Scrolling_
+
+
