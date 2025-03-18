@@ -46,7 +46,7 @@ Allows you to use a bundle like a chest, using the keybind. (Default keybind: `S
 Prevents spamming by combining chat messages and raises chat history limit.
 
 **Mods:**
-- _Compact Chat
+- _Compact Chat_
 - _More Chat History_
 ***
 ### Dual hotbar
