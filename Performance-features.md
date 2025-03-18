@@ -1,4 +1,3 @@
-## Raven Client is a high performance modpack, even more so than OptiFine! Its performance features are listed below.
 ### Better `Video Settings`
 
 Provides a better UI for Minecraft's Video Settings. Mainly controls Sodium, a rendering-based performance mod, but can also control other mods that use Sodium's API.
