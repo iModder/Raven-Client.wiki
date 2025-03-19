@@ -26,3 +26,11 @@ Automatically wraps tooltips to prevent them from running off screen.
 
 **Mods:**
 - _ToolTipFix_
+***
+### Chat height fix
+
+Raises the chat above the armor bar.
+
+**Mods:**
+- _Higher Chat (chat above armor bar)_
+***
