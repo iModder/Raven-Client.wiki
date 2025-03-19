@@ -64,13 +64,6 @@ Allows for changing vanilla and mod UIs. DO NOT DISABLE THIS!!
 **Mods:**
 - _FancyMenu_
 ***
-### Auto lapis
-
-Automatically inserts lapis in enchantment tables.
-
-**Mods:**
-- _Lapis My Zuli_
-***
 ### Move while in UIs
 
 Allows you to move while in various UIs. (Inventory, pause, etc.)
