@@ -122,5 +122,17 @@ Smooth UI transitions, smooth scrolling, non-common items have particle trails w
 - _Smooth Screen_
 - _Immersive UI_
 - _Smooth Scrolling_
+***
+### Better world creation menu
 
+Improves the world creation menu by adding animations and pictures.
 
+**Mods:**
+- _Modern World Creation_
+***
+### Search function
+
+Lets you search containers by using the search bar.
+
+**Mods:**
+- _Searchables_
