@@ -70,7 +70,7 @@ Lets Minecraft recognize resource packs within folders, so that you can better o
 **Mods:**
 - _Recursive Resources_
 ***
-### In-game pack downloader
+### In-game pack and world downloader
 
 Allows you to download and update resource packs, shaders, datapacks, and even worlds, all within Minecraft. Downloads from CurseForge and/or Modrinth. To download worlds, go to the `Singleplayer` menu. Then, click `New World`. There will be a `Download` tab in the top right. 
 To download resource packs, go to the `Resource Pack` menu. Then, click the `+` icon.
