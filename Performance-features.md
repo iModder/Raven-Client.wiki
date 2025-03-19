@@ -7,6 +7,13 @@ Provides a better UI for Minecraft's Video Settings. Mainly controls Sodium, a r
 - _Reese's Sodium Options_
   - Depends on _Sodium_
 ***
+### Level of detail rendering
+
+Renders far-off chunks with less detail to improve performance
+
+**Mods:**
+- _Distant Horizons_
+***
 ### Other performance optimizations
 
 Makes Minecraft run a lot faster.
