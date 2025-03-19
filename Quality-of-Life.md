@@ -19,3 +19,61 @@ Shows both your hunger level AND the health of your mount (horse, donkey, camel,
 
 **Mods:**
 - _Better Mount HUD_
+***
+### Auto lapis
+
+Automatically inserts lapis in enchantment tables.
+
+**Mods:**
+- _Lapis My Zuli_
+***
+### Copy coordinates
+
+Press the keybind to copy your current coordinates. (Default keybind: `N/A`)
+
+**Mods:**
+- _Location Copy_
+***
+### Mod list and configurator
+
+Adds a screen to view all loaded mods and configure them. DO NOT DISABLE THIS!!
+
+**Mods:**
+- _Mod Menu_
+***
+### Recent mods
+
+Displays recent mods at the top in the Mod Menu.
+
+**Mods:**
+- _ModListMemory_
+  - Depends on _Mod Menu_
+***
+### Anti-crash
+
+Prevents most crashes from closing the game. It does this by showing you the error, then asking you whether you would like to quit the game or return to the title screen.
+
+**Mods:**
+- _Not Enough Crashes_
+***
+### Reconnect
+
+Adds a `Reconnect` button to server pause screens. Pressing it will disconnect you from the server, then rejoin it.
+
+**Mods:**
+- _Reconnect Mod: Reloaded_
+***
+### Resource pack folders
+
+Lets Minecraft recognize resource packs within folders, so that you can better organize them.
+
+**Mods:**
+- _Recursive Resources_
+***
+### In-game pack downloader
+
+Allows you to download and update resource packs, shaders, datapacks, and even worlds, all within Minecraft. Downloads from CurseForge and/or Modrinth. To download worlds, go to the `Singleplayer` menu. Then, click `New World`. There will be a `Download` tab in the top right. 
+To download resource packs, go to the `Resource Pack` menu. Then, click the `+` icon.
+
+**Mods:**
+- _Resourcify_
