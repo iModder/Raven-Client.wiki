@@ -44,3 +44,4 @@ Makes Minecraft run a lot faster.
 - _Sodium Extra Information_
 - _Sodium Extras_
 - _Very Many Players_
+- _Particle Core_
