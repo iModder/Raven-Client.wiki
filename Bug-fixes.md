@@ -34,3 +34,10 @@ Raises the chat above the armor bar.
 **Mods:**
 - _Higher Chat (chat above armor bar)_
 ***
+### Sodium path blocks lighting fix
+
+Fixes Sodium rendering path blocks as full blocks, and therefore giving the wrong light level to them.
+
+**Mods:**
+- _Sodium Shadowy Path Blocks_
+  - Depends on _Sodium_
