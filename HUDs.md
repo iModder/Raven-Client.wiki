@@ -19,4 +19,23 @@ Displays player's and mob's health above their head.
 **Mods:**
 - _Neat_
 ***
-### 
+### Show gamertag in F5
+
+Displays your gamertag while in 3rd person.
+
+**Mods:**
+- _Who am I?_
+***
+### Status effect time
+
+Shows the time remaining on status effects.
+
+**Mods:**
+- _Status Effect Timer_
+***
+### TNT Timer
+
+Displays when the most recently placed TNT is going to explode above the hotbar.
+
+**Mods:**
+- _TNTimer - OnScreen_
