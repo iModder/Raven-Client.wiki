@@ -77,3 +77,10 @@ To download resource packs, go to the `Resource Pack` menu. Then, click the `+` 
 
 **Mods:**
 - _Resourcify_
+***
+### In-game reauthentication
+
+Allows you to reauthenticate your connection.
+
+**Mods:**
+- _Auth Me_
