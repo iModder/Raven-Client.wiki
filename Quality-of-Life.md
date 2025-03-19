@@ -84,3 +84,45 @@ Allows you to reauthenticate your connection.
 
 **Mods:**
 - _Auth Me_
+***
+### Higher render/simulation distances than server allows
+
+Stores chunk data to use later, so that you can have higher render/simulation distances than the server would normally allow.
+
+**Mods:**
+- _Bobby_
+***
+### Chat notifications
+
+Plays a sound when a certain word or phrase is said in chat. Can also highlight the word/phrase.
+
+**Mods:**
+- _Chat Notify_
+***
+### Fast world quitting
+
+When quitting a singleplayer world, the world saves in the background, allowing you to do more important things with your time.
+
+**Mods:**
+- _FastQuit_
+***
+### Freelook
+
+Allows you to change perspective without moving the character while holding/toggling the keybind. (Default keybind: `Right Alt`)
+
+**Mods:**
+- _Freelook_
+***
+### Extra furnace information
+
+Displays extra information in the furnace UI.
+
+**Mods:**
+- _Frank_
+***
+### Snaplook
+
+Lets you press the keybind to look behind you. (Default keybind: `R`)
+
+**Mods:**
+- _Look Behind_
