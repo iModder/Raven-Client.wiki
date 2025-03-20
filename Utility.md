@@ -174,3 +174,23 @@ Lets you press the keybind to look behind you. (Default keybind: `R`)
 
 **Mods:**
 - _Look Behind_
+### Chat heads
+
+At the beginning of a chat message (configurable), the player's head will be displayed.
+
+**Mods:**
+- _Chat Heads_
+***
+### Controller support
+
+Adds support for controllers. Can automatically detect brand of controller. (Switch, Xbox, PlayStation, etc.)
+
+**Mods:**
+- _Controlify_
+***
+### In-game skin loader
+
+Loads skins and capes from online or from your computer.
+
+**Mods:**
+- _CustomSkinLoader_
