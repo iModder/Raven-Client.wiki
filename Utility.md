@@ -53,3 +53,10 @@ Changes armor bar textures to whatever armor you are wearing.
 
 **Mods:**
 - _Armor Chroma for Fabric_
+***
+### In-game browser
+
+Allows you to browse the web using the keybind. (Default keybind: `B`)
+
+**Mods:**
+- _Cubium_
