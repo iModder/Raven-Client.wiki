@@ -223,3 +223,66 @@ Automatically swaps your Elytra and best chestplate when you fly and when you to
 
 **Mods:**
 - JJElytraSwap
+***
+### Mining helper
+
+Displays helpful information about how close you are to the best level to mine the ore you want. Open the detailed screen using the keybind. (Default keybind: `O`)
+
+**Mods:**
+- _Miner's Guide_
+***
+### Voice chat
+
+Popular Minecraft mod that adds proximity voice chat to Minecraft. Note: This only works if other players have the mod installed.
+
+**Mods:**
+- _Simple Voice Chat_
+### Replay mod
+
+Records the whole world, so you can go back and watch like in spectator mode.
+
+**Mods:**
+- _Replay Mod_
+***
+### Connect to any server version
+
+Allows you to connect to these server versions via a protocol translator:
+- Alpha
+- Beta
+- Snapshot
+- Classic
+- April Fool's
+- 1.0.0-latest
+- Bedrock servers
+
+**Mods:**
+- _ViaVersion_
+- _ViaFabricPlus_
+***
+### Fullbright
+
+Like night vision. Just change your brightness to 1500%.
+
+**Mods:**
+- _Sodium Fullbright_
+***
+### Keystrokes
+
+Shows what keys you press.
+
+**Mods:**
+- _TipTapShow_
+***
+### Better view bobbing
+
+Splits the view bobbing options into two separate ones: `Camera Bobbing` and `Hand Bobbing`.
+
+**Mods:**
+- _View Bobbing Options_
+***
+### Minimap
+
+Small world overview at the (customizable) top left. Enlarge the map by holding the keybind. (Default keybind: `Z`)
+
+**Mods:**
+- _Xaero's Minimap_
