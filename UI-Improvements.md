@@ -34,13 +34,6 @@ Allows hotswapping hotbars using the keybind. (Default keybind: `V`) Swaps with 
 **Mods:**
 - _Double Hotbar_
 ***
-### In-game browser
-
-Allows you to browse the web using the keybind. (Default keybind: `B`)
-
-**Mods:**
-- _Cubium_
-***
 ### Better keybinds screen
 
 Adds search functions to the keybinds menu.
