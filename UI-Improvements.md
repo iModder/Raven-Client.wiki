@@ -57,13 +57,6 @@ Allows for changing vanilla and mod UIs. DO NOT DISABLE THIS!!
 **Mods:**
 - _FancyMenu_
 ***
-### Move while in UIs
-
-Allows you to move while in various UIs. (Inventory, pause, etc.)
-
-**Mods:**
-- _InvMove_
-***
 ### Inventory improvements
 
 Slot cycling, durability HUD, automatic stack refill, automatic tool selection, inventory sorting, and paperdoll. Also allows items to be visible in boats and dynamic armor bar colors. Press the keybind to quickly switch to other containers, the default is `TAB`.
