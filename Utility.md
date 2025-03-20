@@ -194,3 +194,10 @@ Loads skins and capes from online or from your computer.
 
 **Mods:**
 - _CustomSkinLoader_
+***
+### Local hosted server
+
+Open LAN worlds to the public.
+
+**Mods:**
+- _e4mc_
