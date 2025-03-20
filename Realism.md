@@ -22,3 +22,10 @@ Adds splashes and wakes to Minecraft.
 
 **Mods:**
 - _Wakes_
+***
+### Elytra physics
+
+Adds realistic flight to Elytra.
+
+**Mods:**
+- _Do a Barrel Roll_
