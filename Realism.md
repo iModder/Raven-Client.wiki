@@ -29,3 +29,25 @@ Adds realistic flight to Elytra.
 
 **Mods:**
 - _Do a Barrel Roll_
+***
+### More step sounds
+
+Adds dynamic sounds for every block you walk on.
+
+**Mods:**
+- _Presence Footsteps_
+***
+### Dynamic Lights
+
+Holding a light-emitting block in either hand emits light around you. Highly configurable.
+
+**Mods:**
+- _Sodium Dynamic Lights_
+***
+### Player model changes
+
+3d skin layers, wavy capes.
+
+**Mods:**
+- _3D Skin Layers_
+- _Wavey Capes_
