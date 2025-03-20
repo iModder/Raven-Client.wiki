@@ -73,12 +73,13 @@ Maps show previews, shulker boxes show their contents in the form of an image.
 ***
 ### Modern UI
 
-Smooth UI transitions, smooth scrolling, non-common items have particle trails when moving them in inventories.
+Smooth UI transitions, smooth scrolling, item highlighting, non-common items have particle trails when moving them in inventories.
 
 **Mods:**
 - _Smooth Screen_
 - _Immersive UI_
 - _Smooth Scrolling_
+- _Item Highlighter_
 ***
 ### Better world creation menu
 
