@@ -26,4 +26,9 @@ Support for shaders.
 **Mods:**
 - _Iris_
 ***
-###
+### Better player animations
+
+Fixes a few animation-related bugs, and adds some vanilla-friendly animations.
+
+**Mods:**
+- _Not Enough Animations_
