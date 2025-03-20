@@ -61,12 +61,13 @@ Allows you to browse the web using the keybind. (Default keybind: `B`)
 **Mods:**
 - _Cubium_
 ***
-### Portal GUI
+### GUI Flexibility
 
-Allows the use of various GUIs while in a Nether Portal. (Inventory, chat, etc.)
+Allows you to open GUIs while in a portal (Chat, inventory, etc.). Also allows you to move while in your inventory or other GUIs.
 
 **Mods:**
 - _Allow Portal GUIs_
+- _InvMove_
 ***
 ### Unobtrusive
 
