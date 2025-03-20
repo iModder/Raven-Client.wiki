@@ -39,3 +39,17 @@ Displays when the most recently placed TNT is going to explode above the hotbar.
 
 **Mods:**
 - _TNTimer - OnScreen_
+***
+### Saturation and health helper
+
+Displays a tooltip over all food items that shows the saturation and health regained. Also shows saturation bar and how much health can be healed by eating a food.
+
+**Mods:**
+- _AppleSkin_
+***
+### Better armor bar
+
+Changes armor bar textures to whatever armor you are wearing.
+
+**Mods:**
+- _Armor Chroma for Fabric_
