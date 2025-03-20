@@ -202,3 +202,24 @@ Open LAN worlds to the public.
 
 **Mods:**
 - _e4mc_
+***
+### What am I looking at (WAILA)
+
+Displays info about the block you are currently looking at. Very customizable.
+
+**Mods:**
+- _Jade_
+***
+### Schematic mod
+
+Complicated, look up: `What does Litematica do in Minecraft`
+
+**Mods:**
+- _Litematica_
+***
+### Dynamic Elytra swapping
+
+Automatically swaps your Elytra and best chestplate when you fly and when you touch ground.
+
+**Mods:**
+- JJElytraSwap
